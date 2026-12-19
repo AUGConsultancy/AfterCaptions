@@ -1,0 +1,46 @@
+/* src/app/globals.css */
+@import "tailwindcss";
+
+@keyframes proBlurIn {
+  0% { opacity: 0; transform: translateY(10px) scale(0.96); filter: blur(6px); }
+  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+
+@keyframes proPunchIn {
+  0% { opacity: 0; transform: scale(0.72); filter: blur(4px); }
+  68% { opacity: 1; transform: scale(1.06); filter: blur(0); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes proSlideLeft {
+  0% { opacity: 0; transform: translateX(18px); filter: blur(4px); }
+  100% { opacity: 1; transform: translateX(0); filter: blur(0); }
+}
+
+@keyframes proWhipSkew {
+  0% { opacity: 0; transform: skewX(-12deg) translateX(-14px); filter: blur(4px); }
+  100% { opacity: 1; transform: skewX(0deg) translateX(0); filter: blur(0); }
+}
+
+@keyframes proMaskUp {
+  0% { opacity: 0; transform: translateY(16px); clip-path: inset(100% 0 0 0); }
+  100% { opacity: 1; transform: translateY(0); clip-path: inset(0 0 0 0); }
+}
+
+@keyframes proTrackSpread {
+  0% { opacity: 0; letter-spacing: 0.28em; filter: blur(4px); }
+  100% { opacity: 1; letter-spacing: 0.04em; filter: blur(0); }
+}
+
+@keyframes proLineExpand {
+  0% { transform: scaleX(0); opacity: 0; }
+  100% { transform: scaleX(1); opacity: 1; }
+}
+
+.animate-pro-in { animation: proBlurIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-pro-punch { animation: proPunchIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-pro-slide { animation: proSlideLeft 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-pro-whip { animation: proWhipSkew 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-pro-mask { animation: proMaskUp 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-pro-track { animation: proTrackSpread 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-pro-line { animation: proLineExpand 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
